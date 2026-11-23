@@ -1,5 +1,21 @@
 [
   {
+    "title": "Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs",
+    "authors": "Kalin Nonchev, Yunsu Jang, Stellor Nlandu Khodo, Viktor Hendrik Koelzer, Gunnar Rätsch, and Matthias B. Moor",
+    "venue": "medRxiv",
+    "year": 2026,
+    "link": "https://doi.org/10.64898/2026.11.17.26368273",
+    "date": "2026-11-19"
+  },
+  {
+    "title": "SCOPE: Single-Cell Omics Prediction from Histology via RNA-Protein Prior Enhancement",
+    "authors": "Le-Yang Tao, Xuan Gong, Lu-Yuan Xie, A. Beniwal, Yu-Qi Tan, and Kun-Hsing Yu",
+    "venue": "arXiv",
+    "year": 2026,
+    "link": "https://doi.org/10.48550/arxiv.2611.24104",
+    "date": "2026-11-18"
+  },
+  {
     "title": "STMoE: Multi-Scale Mixture-of-Experts for Single-Cell Gene Expression Prediction from Histology",
     "authors": "Xi Li, Ya-Qi Hu, Zi-Heng Duan, Chao-Yang Wang, and Jing Zhang",
     "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
@@ -10,9 +26,9 @@
   {
     "title": "CellPlex: Benchmarking Single-Cell Spatial Proteomics Prediction from H&E",
     "authors": "Zi-Jun Gao, Yi-Jiang Chen, Xiang-De Luo, and Pheng-Ann Heng",
-    "venue": "",
+    "venue": "arXiv",
     "year": 2026,
-    "link": "https://www.semanticscholar.org/paper/920a40bf247e53248537f1c704490a4ca9b01482",
+    "link": "https://doi.org/10.48550/arxiv.2611.02506",
     "date": "2026-11-02"
   },
   {
